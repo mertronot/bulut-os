@@ -2,7 +2,7 @@
 
 **BTÖ-303** · [Ders yönergesi](ders-yonergesi.md) · [Ders notları](docs/ders-notlari.md)
 
-Tarayıcıda çalışan bir masaüstünde dosya yöneticisini, not defterini, hesap makinesini ve diğer araçları açın.
+BulutOS, dosya yönetimi ve masaüstü uygulamalarını tarayıcı üzerinden sunan bir çalışma ortamıdır. Kullanıcılar aynı masaüstünde birden fazla pencere açabilir, metin belgelerini düzenleyebilir ve görseller üzerinde işlem yapabilir. Uygulama, dosyaları ve masaüstü tercihlerini yerel olarak saklar.
 
 ## İlk kurulum
 
@@ -17,9 +17,9 @@ npm run dev
 
 [Uygulamayı localhost üzerinde açın](http://localhost:3000). Sunucuyu durdurmak için **Ctrl+C** kullanın. Sonraki açılışlarda proje klasöründe yalnızca `npm run dev` çalıştırın.
 
-## İlk deneme
+## Kullanım
 
-3–20 İngilizce harf ve rakamdan oluşan bir masaüstü kodu girin. Simgeleri çift tıklayarak uygulamaları açın. Aynı kodla tekrar girince kayıtlarınıza erişebilirsiniz.
+3–20 İngilizce harf ve rakamdan oluşan bir masaüstü kodu girin. Simgeleri çift tıklayarak uygulamaları açın. Aynı kodla yeniden giriş yaptığınızda kayıtlarınıza erişebilirsiniz.
 
 Dosyalar ve ayarlar `.local-blob/` altında tutulur. Masaüstü kodu bir parola değildir. Özel dosyalar kullanmayın. Bu sürümde Vercel Blob hesabı veya erişim anahtarı gerekmez.
 
@@ -35,4 +35,4 @@ Dosyalar ve ayarlar `.local-blob/` altında tutulur. Masaüstü kodu bir parola 
 
 ---
 
-Bu örnek, derste öğretmen bilgisayarında yapay zekâ desteğiyle geliştirildi. Ders yönergesi özgün ödev koşullarını içerir. Bu sürüm tek bilgisayarda yerel kullanım içindir. Bulut kurulumu gerekmez. Gerçek kişisel verileri ve gizli anahtarları depoya eklemeyin.
+Bu sürüm, bulut hizmeti yapılandırması gerektirmeden yerel ortamda çalışır. Kişisel veriler ve gizli anahtarlar sürüm kontrolü dışında tutulmalıdır.
