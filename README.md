@@ -1,6 +1,6 @@
 # BulutOS
 
-**BTÖ-303 · Ara uygulama 8** · [Ders yönergesi](26-27-bto-303-ara-uygulama-8.md) · [Ders notları](docs/ders-notlari.md)
+**BTÖ-303** · [Ders yönergesi](ders-yonergesi.md) · [Ders notları](docs/ders-notlari.md)
 
 Tarayıcıda çalışan bir masaüstünde dosya yöneticisini, not defterini, hesap makinesini ve diğer araçları açın.
 
@@ -9,8 +9,8 @@ Tarayıcıda çalışan bir masaüstünde dosya yöneticisini, not defterini, he
 Git, Node.js 24 LTS ve npm gerekir. Aşağıdaki komutları yeni bir klasör oluşturabileceğiniz bir terminalde çalıştırın.
 
 ```bash
-git clone https://github.com/mertronot/bto303-ara-8.git
-cd bto303-ara-8
+git clone https://github.com/mertronot/bulut-os.git
+cd bulut-os
 npm ci
 npm run dev
 ```
